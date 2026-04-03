@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Задания для проверки знаний по верстке/js</h1>
+      <h2>Задание 1: Плиточная сетка</h2>
+      <button id="toggleView">Показать списком</button>
+      <div class="tilesContainerTable" id="tilesContainer">
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+      </div>
+      <button id="showMore">Показать еще</button>
+      <h2>Задание 2: Валидатор форм</h2>
+      <form id="validateForm">
+        <input
+          type="text"
+          name="name"
+          required
+          placeholder="Текст"
+          pattern="^\S+$"
+        />
+
+        <input
+          type="tel"
+          name="tel"
+          required
+          placeholder="Телефон"
+          pattern="^\+?[1-9]\d{7,14}$"
+        />
+
+        <input
+          type="email"
+          name="email"
+          required
+          placeholder="Email"
+          pattern="^[^\s@]+@[^\s@]+\.[^\s@]{2,}$"
+        />
+
+        <button type="submit">Отправить</button>
+      </form>
+      <h2>Задание 3: Функция setPlusIcon</h2>
+      <ul id="menu">
+        <li>
+          <a href="https://google.com" target="_blank">Пункт 1</a>
+          <ul>
+            <li>
+              <a href="https://google.com" target="_blank">Подпункт 1.1</a>
+            </li>
+            <li>
+              <a href="https://google.com" target="_blank">Подпункт 1.2</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="https://google.com" target="_blank">Пункт 2</a></li>
+        <li>
+          <a href="https://google.com" target="_blank">Пункт 3</a>
+          <ul>
+            <li>
+              <a href="https://google.com" target="_blank">Подпункт 3.1</a>
+            </li>
+            <li>
+              <a href="https://google.com" target="_blank">Подпункт 3.2</a>
+            </li>
+            <li>
+              <a href="https://google.com" target="_blank">Подпункт 3.3</a>
+              <ul>
+                <li>
+                  <a href="https://google.com" target="_blank"
+                    >Подпункт 3.3.1</a
+                  >
+                </li>
+                <li>
+                  <a href="https://google.com" target="_blank"
+                    >Подпункт 3.3.2</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <h2>Задание 4: Кнопка Undo</h2>
+      <form id="undoForm">
+        <input type="text" name="name" placeholder="Имя" />
+        <input type="text" name="surname" placeholder="Фамилия" />
+        <label> <input type="checkbox" name="checbox" /> Принять</label>
+        <button type="button" id="undo">Назад</button>
+      </form>
+      <div></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
